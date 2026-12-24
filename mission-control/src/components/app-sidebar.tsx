@@ -57,6 +57,7 @@ const mainLinks = [
 const taskLinks = [
   { href: "/priority-matrix", label: "Priority Matrix", icon: Grid2x2 },
   { href: "/status-board", label: "Status Board", icon: Columns3 },
+  { href: "/analytics", label: "Task Analytics", icon: BarChart3 },
 ];
 
 const commsLinks = [
